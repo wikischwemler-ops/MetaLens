@@ -10,6 +10,7 @@ MetaLens is a Windows desktop prototype for inspecting file-system information a
 - Keep file contents unchanged. Embedded metadata such as EXIF, PDF properties, and Office document properties is not yet read or edited.
 - Treat unrecognized file formats as unknown rather than inferring support from the extension.
 - Use the MetaLens icon in both the Windows executable and application window/taskbar.
+- Open completely visible on every display from 13 to 27 inches, with the content scaled in proportion; the window returns by itself after a display change.
 
 Timestamp and attribute availability and behavior depend on the file system and the user's permissions. If a save fails, MetaLens attempts to restore the original metadata and reports when restoration also fails.
 

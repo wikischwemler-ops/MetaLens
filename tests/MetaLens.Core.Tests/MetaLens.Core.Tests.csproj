@@ -19,6 +19,10 @@
   </ItemGroup>
 
   <ItemGroup>
+    <Compile Include="..\..\src\MetaLens.Desktop\WindowFit.cs" Link="WindowFit.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
     <ProjectReference Include="..\..\src\MetaLens.Core\MetaLens.Core.csproj" />
   </ItemGroup>
 
