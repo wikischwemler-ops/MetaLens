@@ -20,6 +20,7 @@ public partial class MainWindow : Window
     public MainWindow()
     {
         InitializeComponent();
+        _ = new ScreenFit(this, new DesignSize(Width, Height));
     }
 
     private void OnOpenFileClick(object sender, RoutedEventArgs e)
