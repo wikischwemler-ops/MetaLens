@@ -2,6 +2,8 @@
 
 MetaLens is a Windows program that shows what the file system knows about a file: name, path, size, times, attributes and a format guess from the file signature. Creation, access and write times and the read-only attribute can be changed after a preview and a confirmation. The content of the file is never touched.
 
+![MetaLens: the whole window with an opened file](docs/images/hauptfenster.png)
+
 ## Key points
 
 - Open a file with the picker or by drag and drop
